@@ -53,6 +53,6 @@ src/
 ## ⚙️ Kurulum
 
 ```bash
-npm install
+pnpm install
 npx prisma migrate dev
-npm run dev
+pnpm run dev
